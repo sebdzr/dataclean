@@ -1,0 +1,67 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Entornos y herramientas locales
+venv/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ejecuciones y diagnóstico generado
+output/
+examples/reportes/
+.preparacion-*/
+*.log
+*.inspect.ndjson
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Temporales, bloqueos de Office y paquetes de construcción
+~$*
+*.tmp
+*.bak
+build/
+dist/
+*.egg-info/
+
+# Credenciales privadas
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Preparacion privada de publicacion
+.publication-private/
+.publication-staging/
+
+# Skills y configuración privada de agentes
+.agents/
+.codex/
+skills-lock.json
+
+# Evidencias internas conservadas localmente
+/STATUS.md
+/QA-REPORT.md
+/SECURITY-REPORT.md
+/REMEDIATION-REPORT.md
+/EXCEL-INTEGRATION-REPORT.md
+/INVENTORY-ACCEPTANCE-REPORT.md
+/WORKBOOK-INSPECTION-REPORT.md
+/DESKTOP-INTERFACE-REPORT.md
+/docs/PUBLICATION-READINESS.md
+/docs/RELEASE-GATE.md
+/docs/EVIDENCE-PROVENANCE.md
+/docs/LICENSE-DECISION.md
+/docs/images/manifest.json
+/examples/resultado_pruebas.txt
+/examples/inspector_demo_evidencia.json
+
+# Diagnósticos históricos; las regresiones publicables viven en tests/
+/diagnostics/

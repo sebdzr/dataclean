@@ -1,0 +1,13 @@
+{
+  "hoja": "Presupuesto",
+  "dimension_contenido": "B2:G14",
+  "celdas_con_contenido": 44,
+  "combinadas": ["B2:F2"],
+  "filas_ocultas": [{"fila": 8, "coordenadas": ["B8", "C8", "D8", "E8", "F8", "G8"]}],
+  "columnas_ocultas": [{"columna": "G", "coordenadas": ["G5", "G6", "G7", "G8", "G9", "G10"]}],
+  "formulas": ["E6", "E7", "E8", "E9", "C10", "D10", "E10"],
+  "errores": [{"coordenada": "C13", "valor": "#DIV/0!"}],
+  "encabezados": ["B5:G5"],
+  "grupos_repetidos": 0,
+  "totales": {"presupuesto": 2700, "gasto": 2250, "disponible": 450}
+}

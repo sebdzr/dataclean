@@ -1,0 +1,15 @@
+{
+  "recibidas": 7,
+  "aceptadas": ["A01", "A02", "A05", "A06"],
+  "omitidas": ["A03"],
+  "cuarentena": ["A04", "A07"],
+  "incidencias": [
+    {"id_fuente": "A03", "incidencia": "DUP_EXACTO", "accion": "OMITIR"},
+    {"id_fuente": "A04", "incidencia": "SALDO_NEGATIVO", "accion": "CUARENTENA"},
+    {"id_fuente": "A07", "incidencia": "UNIDAD_INCOMPATIBLE", "accion": "CUARENTENA"}
+  ],
+  "saldos": [
+    {"bodega": "B01", "sku": "000101", "lote": "000001", "vence": "2027-12-31", "unidad": "und", "saldo": "40"},
+    {"bodega": "B01", "sku": "000102", "lote": "000002", "vence": "2027-12-31", "unidad": "und", "saldo": "15"}
+  ]
+}
